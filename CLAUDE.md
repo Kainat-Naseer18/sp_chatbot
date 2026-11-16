@@ -37,5 +37,8 @@ chunks + question) -> answer in the student's language + source link (youtu.be/I
 ingest/ (download, transcribe, chunk, index)  backend/ (FastAPI app, search, prompt, llm.py)
 widget/ (React)  eval/ (test questions, LangSmith scripts)  data/ (audio, transcripts, chroma)
 
+Each folder (ingest, backend, widget, eval, data) has its own CLAUDE.md with that area's rules and current state.
+When a feature changes an area, update that folder's CLAUDE.md too (layout, rules, "Current state").
+
 ## Current status
 Planning done. Next: transcribe 3 test videos and compare Whisper settings.
