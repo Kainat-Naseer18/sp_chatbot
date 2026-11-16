@@ -50,6 +50,7 @@ Do this before committing the final changes, and only once:
 2. **Update docs that changed:** check each of these against what was actually built and edit only what is now out of date:
    - `README.md`: setup, run commands, layout, status
    - `CLAUDE.md`: stack, pipeline, layout, and the "Current status / Next" line
+   - the `CLAUDE.md` inside every folder the branch touched (`ingest/`, `backend/`, `widget/`, `eval/`, `data/`): layout, rules, and "Current state". If a new top-level folder was added, create its `CLAUDE.md` too
    - `docs/specs/<slug>.md` and `docs/plans/<slug>.md`: record decisions or scope that changed during implementation, and mark finished plan steps
    If nothing is stale, leave the files alone and say so. Commit doc updates as `docs: ...`.
 
